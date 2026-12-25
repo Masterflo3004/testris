@@ -1,0 +1,1 @@
+<!--Um generelle ziele für ein projekt festzulegen, z.B. performance ziele etc.-->

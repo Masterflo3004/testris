@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(/docs/UML.puml)",
+      "Edit(/.claude/settings.json)",
+      "Read(.env)",
+      "Edit(/docs/specs/**)",
+      "Edit(/docs/ziele.md)"
+    ],
+    "ask": [
+      "Edit(/CLAUDE.md)",
+      "Edit(/README.md)"
+    ]
+  }
+}
