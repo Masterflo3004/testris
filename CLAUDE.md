@@ -1,20 +1,22 @@
-# <!-- Titel>
-<!-- eine kleine grobe beschreibung des Projektes -->
+# Testris
+Ein kleines spiel bei welchem man fallende blöcke steuern muss um Reihen zu bilden.
 
 # Module
-<!-- welche dateien soll es geben und was sollen sie beinhalten -->
+- render.js - das rendering der Szene mit three.js
+- nvx.js - dass laden von nvx voxel modellen (die spezifikation befindet ssich im nvx Voxxel skill)
+- main.js - die Main-Loop sowie die eingabe etc. 
 
-# Ablauf
-<!-- wie soll die KI an die aufgabe herangehen -->
+
+# Ablauf (für jede datei)
+1. Durchlesen der benötigten spezifikationen
+2. planen der benötigten funktionen
+3. schreiben des entsprechenden codes
 
 # Regeln
-<!-- Regeln bezüglich des codes und der formattierung -->
+- Der Code muss für menschen lesbar sein. (Zeilenumbrüche und Kommentare)
+- Im docs ordner muss eine datei mit erklärungen des codes sein.
+- 
 
-# Sicherheit
-<!-- Regeln bezüglich der sicherheit z.B. netzwerk verkehr immer Verschlüsseln etc. -->
-
-# Netzwerk und Leistung
-<!-- Tips um eine gewisse leistung zu steuern -->
 
 
 # Dokumente
@@ -23,4 +25,4 @@
 - Passt etwas nicht zusammen, nachfragen statt abweichen.
 
 # Fertig heißt
-- <!-- ab wann ist die aufgabe als fertig zu betrachten -->
+- Wenn alle benötigten spezifikationen umgesetzt und alle ziele erreicht sind

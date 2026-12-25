@@ -1,1 +1,4 @@
-<!--Um generelle ziele für ein projekt festzulegen, z.B. performance ziele etc.-->
+Performance:
+- Das spiel MUSS mit mindestens 60 fps laufen
+- Es darf KEINEN unnötigen code geben
+
