@@ -1,7 +1,7 @@
 Generelles Design:
 - ein 3d Voxel look
-- realistisches licht, schatten und reflektionen
-
+- realistisches licht, schatten, reflexionen und volumetrische wolken
+- die klötze sollen wie "energiewürfel aussehen", also leicht durchsichtig und bunt. Sie sollen auch minimal leuchten
 
 
 Schrift

@@ -2,9 +2,13 @@
 Ein kleines spiel bei welchem man fallende blöcke steuern muss um Reihen zu bilden.
 
 # Module
+- vfx - alle vfx effekte wie z.B. volumetirsche wolken, reflexionen etc.
 - render.js - das rendering der Szene mit three.js
 - nvx.js - dass laden von nvx voxel modellen (die spezifikation befindet ssich im nvx Voxxel skill)
 - main.js - die Main-Loop sowie die eingabe etc. 
+- stages.js - Logik für die verschiedenen Stages
+- index.html - der einstzigspunkt für die website
+- style.css (optional) - der style für die webiste
 
 
 # Ablauf (für jede datei)
@@ -15,7 +19,7 @@ Ein kleines spiel bei welchem man fallende blöcke steuern muss um Reihen zu bil
 # Regeln
 - Der Code muss für menschen lesbar sein. (Zeilenumbrüche und Kommentare)
 - Im docs ordner muss eine datei mit erklärungen des codes sein.
-- 
+- das repository soll sich so wie es ist für eine veröffentlichung über github pages eignen
 
 
 
@@ -26,3 +30,5 @@ Ein kleines spiel bei welchem man fallende blöcke steuern muss um Reihen zu bil
 
 # Fertig heißt
 - Wenn alle benötigten spezifikationen umgesetzt und alle ziele erreicht sind
+
+
